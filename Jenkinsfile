@@ -1,5 +1,8 @@
 pipeline {
     agent any
+    tools {
+        go 'go-tool'
+    }
     stages {
         stage('Test and Coverage') {
             steps {
